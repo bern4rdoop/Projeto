@@ -1,0 +1,33 @@
+:root {
+  font-family: "Alice", serif;;
+  font-display: #291B1A;
+}
+
+
+
+body::-webkit-scrollbar {
+  background-image: url(/assets/bg-image.png);
+  background-size: cover;
+  display: none;
+}
+
+#page {
+  box-sizing: border-box;
+  width: 800px;
+  padding: 24px;
+  background-color: #F0E8C2;
+  border-radius: 24px;
+  margin: auto;
+}
+
+h1 {
+  line-height: 140%;
+  font-size: 40px;
+}
+
+h2 {
+  line-height: 150%;
+  font-size: 24px;
+  
+}
+
